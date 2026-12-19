@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Prasenjit Jana</h1>
-<h3 align="center">Technical Operations & Engineering Leader | AI/LLM Automation | Cloud & Platform Engineering Copy subtitle</h3>
+<h3 align="center">Technical Operations & Engineering Leader | AI/LLM Automation | Cloud & Platform Engineering </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=prasenjitjana-highspring&label=Profile%20views&color=0e75b6&style=flat" alt="prasenjitjana-highspring" /> </p>
 
